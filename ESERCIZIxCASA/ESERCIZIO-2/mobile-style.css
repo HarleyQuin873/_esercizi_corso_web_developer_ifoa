@@ -1,0 +1,35 @@
+@media screen and (max-width: 768px) {
+    .contenitore-menu {
+        display: none;
+    }
+    .due-colonne {
+        margin-left: 0;
+    }
+    .due-colonne p {
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .pulsante-menu {
+        display: inline-block;
+        color: #000;
+        text-decoration: none;
+        border: 2px solid #000;
+        background-color: #FFF;
+        padding: 4px 20px;
+        position: fixed;
+        z-index: 1;
+    }
+    #menu:target {
+        display: block;
+    }
+    .contenitore-menu {
+        z-index: 2;
+    }
+    .pulsante-chiusura {
+        position: absolute;
+        right: 0;
+        padding: 4px 9px;
+        background: #000;
+        border: 2px solid #ffffff;
+    }
+}

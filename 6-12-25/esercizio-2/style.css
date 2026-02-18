@@ -1,0 +1,95 @@
+.menu{
+    position: fixed;
+     left: 0;
+    top: 0;
+    height: 100vh;
+     width: 300px;
+     background: #FFF;
+    border-right: 2px solid;
+}
+.due-colonne{
+    margin-left: 300px;
+}
+.menu ul li a{
+    display: inline-block;
+    font-size: 30px;
+    font-weight: 10px;
+    text-decoration: none;
+    color: black;
+    border: 10px;
+}
+.colonna{
+    display: inline-block;
+    width: 49%;
+    height: 100vh;
+    position: relative;
+}
+.due-colonne .colonna p{
+    position: absolute;
+    top: 0;
+}
+.contenitore{
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+.due-colonne .colonna img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+ul{
+    list-style-type: none;
+}
+
+.contenitore .due-colonne{
+    margin-left: 0;
+}
+.contenitore .due-colonne .colonna{
+    height: 200px;
+}
+
+
+
+/*.menu{
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 300px;
+    background: #FFF;
+    border-right: 2px solid;
+}
+.due-colonne{
+    margin-left: 300px;
+}
+.colonna{
+    width: 49%;
+    display: inline-block;
+    height: 100vh;
+    position: relative;
+}
+.due-colonne .colonna img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.due-colonne .colonna p{
+    position: absolute;
+    top: 0;
+}
+.contenitore{
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.contenitore .due-colonne{
+    margin-left: 0;
+}
+.contenitore .due-colonne .colonna{
+    height: 200px;
+}
+*/
+

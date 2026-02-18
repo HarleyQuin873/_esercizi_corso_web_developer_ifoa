@@ -1,0 +1,114 @@
+.menu{
+    left: 0;
+    top: 0;
+    position: fixed;
+    background-color: white;
+    height: 100vh;
+    width: 200px;
+    border-right: 2px solid black;
+}
+.menu ul{
+    list-style-type: none; 
+}
+.menu ul li{
+    padding: 5px 5px;
+    margin: 10px 10px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+      padding: 5px 5px;
+    margin: 10px 10px;
+}
+.menu ul li a:hover{
+    border-radius: 30px;
+    text-decoration: underline;
+    color: red;
+}
+.contenitore{
+    margin-left: 200px;
+    position: relative;
+    height: 100vh;
+}
+.copertina{
+    height: 100vh;
+    width: 33%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU6FyL2QATkkzfm-sMb3UbymK36hqLEFf0pQaSn08UcGJDJtenbXQ3cHc0N-2eI0ixKmAyRyvymHSH2xA-cYmFHv9qweKRh42dmdX4YXs&s=10");
+    top: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-block;
+    position: relative;
+}
+.copertina.bill-gates{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS03Mv1inT8L0Nws2Eb9MjNVUFJDSejC31iAFYy8k1c2bLluDYxKQJsssHdpbZ4mSqXudQ5jDvAHjpGBSXECPymgmZQyZmV7pvIe3cHvA&s=10");
+}
+.copertina.elon-musk{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhOjm1S6UfcX3hhCqpOvOIaBmoC2iiR-MbwdbocpBfuS9u--zmg_jSD9NgnlmO9JCRISRyG6PLTTRsquZ_KnwKASuhWEJRXlyvhzdsSG0&s=10");
+}
+.copertina:hover{
+    background-image: url("https://compass-media.vogue.it/photos/5be33c0101acdc00118c3824/2:3/w_2560%2Cc_limit/steve-jobs_588x0.jpg");
+}
+.copertina.bill-gates:hover{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg");
+}
+.copertina.elon-musk:hover{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwywcfA2K3xLKAfa87KE2ok9Dtq55lV4riIYTg6os_WdYnatBYQO9RiXuOX4RSkxUv1bZlEuwTAIWsT5VeLmfMndaFNbDxWMSKI3pf1A&s=10");
+}
+.copertina h3,
+.copertina h2{
+    background-color: black;
+    color: white;
+    padding: 10px 10px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    animation-name: ingresso;
+    animation-duration: 0.8s;
+    animation-timing-function: linear;
+}
+@keyframes ingresso {
+    from{
+        top: 0;
+        opacity: 0;
+    }
+    to{
+        top: 50%;
+        opacity: 1;
+    }
+}
+.copertina h2{
+    background-color: red;
+}
+.copertina h3{
+    z-index: 1;
+}
+.copertina h2{
+    z-index: -1;
+}
+.copertina:hover h2{
+    z-index: 1;
+}
+.copertina:hover h3{
+    z-index: -1;
+}
+body{
+    margin: 0;
+}
+.menu ul li::before{
+    content: "";
+    background-image: url("https://www.shutterstock.com/image-vector/arrow-icon-illustration-isolated-vector-260nw-520019839.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 10px;
+    height: 10px;
+    position: relative;
+    z-index: 1;
+    top: 4px;
+    padding: 0.5px 0.5px;
+    display:inline-block;
+    margin-right: 10px;
+}

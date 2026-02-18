@@ -1,0 +1,37 @@
+h1{
+    color: white;
+    background-color: black;
+    padding: 10px 20px;
+    left: 50%;
+    top: 50%;
+    display: inline-block;
+    transform: translate(-50%,-50%);
+    position: absolute;
+}
+.colonna{
+     width: 33%;
+    background-color: black;
+    display: inline-block;
+    position: relative;
+    height: 100vh;
+    top: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.colonna:nth-child(1){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/f/f7/Avatar_film_2009.JPG");
+}
+
+.colonna:nth-child(2){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/3/3e/Quo_vado.png");
+}
+
+.colonna:nth-child(3){
+    background-image: url("https://media.gqitalia.it/photos/67eeac949edf95a3a9de295b/4:3/w_2560%2Cc_limit/MCDJOWI_EC019.jpg");
+}
+
+body{
+    margin: 0;
+    background-color: blueviolet;
+}

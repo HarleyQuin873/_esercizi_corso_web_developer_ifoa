@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 2</title>
+</head>
+<body>
+    <!-- 
+    1) intestazione 3 centrale con grandezza di 60px   = jack sparrow
+    2) immagine centrata di grandezza 400px            = foto
+    3) lista centrata con margine laterale di 120px    = lista altri personaggi
+    4) due colonne con fondo nero e colore bianco      =  foto    |    descrzione personaggio
+    5) tre colonne                                     = foto    |   foto |     foto
+    6)divisore
+    7) corsivo con grandezza di 40px e colore viola    = fine
+    -->
+
+    <!--   1) intestazione 3 centrale con grandezza di 60px   = jack sparrow-->
+       <h3 style="font-size: 60px; text-align: center;" > Jack Sparrow</h3>
+
+    <!--   2) immagine centrata di grandezza 400px            = foto-->
+       <div style="text-align: center;">
+        <img 
+            src="https://lumiere-a.akamaihd.net/v1/images/bluesteel_d0f846ee.jpeg" 
+            alt=""
+            width="400px"
+            height="400px">
+       </div>
+
+       <!--   3) lista centrata con margine laterale di 120px    = lista altri personaggi-->
+    <div style="text-align: center; margin: 120px; ">
+        <ul style="display: inline-block;">
+            <li>Hector Barbossa</li>
+            <li>Will Turner</li>
+            <li>Elizabeth Swann</li>
+        </ul>
+    </div>
+
+    <!--  4) due colonne con fondo nero e colore bianco      =  foto    |    descrzione personaggio-->
+      <div style="background-color: black; color: white;">
+        <!--1° colonna-->
+            <div style="width: 49%;display: inline-block;">
+
+                <img 
+                    src="https://lumiere-a.akamaihd.net/v1/images/bluesteel_d0f846ee.jpeg" 
+                    alt=""
+                    width="300px"
+                    height="300px">
+            </div>
+
+        <!--2° colonna-->
+            <div style="width: 49%; display: inline-block;">
+
+                <p>
+                    Il capitano Jack Sparrow è il protagonista della saga. Egli è il pirata nobile del Mar dei Caraibi. Fin dal primo film appare come un rozzo e dissoluto uomo di mare, apparentemente scialacquatore particolarmente dedito al consumo di rum, ma in realtà è astuto, calcolatore e noto per il suo comportamento insolito. Usa l'arguzia, l'inganno, l'agilità e la sua bussola unica per raggiungere i suoi obiettivi, preferendo risolvere le controversie con le parole e la ragione piuttosto che con la forza, ma a volte combatte comunque e lo fa in modo piuttosto abile. Nonostante la sua pazza genialità, è moralmente ambiguo, passando una linea sottile tra l'essere un imbroglione e un brav'uomo che difende i suoi alleati. La sua nave, la Perla Nera, è considerata la più veloce e inafferrabile del mondo e Jack le è fortemente legato. Nel terzo film viene presentato inoltre come uno dei nove pirati nobili membri del Consiglio della Fratellanza.
+
+                    È interpretato da Johnny Depp e doppiato in italiano da Fabio Boccanera. In un flashback del quinto film, in cui appare da giovane, è interpretato da Anthony De La Torre.
+                </p>
+            </div>
+      </div>
+
+      <!-- 5) tre colonne                                     = foto    |   foto |     foto-->
+       <div>
+        <!-- colonna 1-->
+            <div style="display: inline-block; width: 33%;">
+                <img src="https://lumiere-a.akamaihd.net/v1/images/bluesteel_d0f846ee.jpeg" alt="" width="300px"
+                    height="300px">
+            </div>
+
+        <!-- colonna 2-->
+            <div style="display: inline-block; width: 33%;">
+                <img src="https://lumiere-a.akamaihd.net/v1/images/bluesteel_d0f846ee.jpeg" alt="" width="300px"
+                    height="300px">
+            </div>
+
+        <!-- colonna 3-->
+            <div style="display: inline-block;  width: 33%;">
+                <img src="https://lumiere-a.akamaihd.net/v1/images/bluesteel_d0f846ee.jpeg" alt="" width="300px"
+                    height="300px">
+            </div>
+       </div>
+
+       <!-- divisore-->
+        <hr>
+
+        <!--  7) corsivo con grandezza di 40px e colore viola    = fine-->
+          <i style="font-size: 40px ; color: blueviolet;">fine</i>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+.colonna{
+    display: inline-block;
+    height: 100vh;
+    width: 45%;
+    position: relative;
+}
+
+.tre-colonne .colonna{
+    width: 30%;
+    background-color: yellow;
+}
+
+.tre-colonne .colonna p{
+    position: absolute;
+    background-color: black;
+    right: 0;
+    top: 30px;
+    color: white;
+}

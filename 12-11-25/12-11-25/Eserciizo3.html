@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 3</title>
+    <style>
+        .tre-colonne .colonna {
+            width: 30%;
+            display: inline-block;
+        }
+
+
+
+         
+
+        #col2 {
+            text-align: center;
+
+        }
+
+        #col3 {
+            text-align: right;
+
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+        }
+
+        h2 {
+            font-size: 60px;
+            color: red;
+        }
+
+        #img-arr {
+
+            border-radius: 100%;
+            margin-top: 200px;
+            height: 400px;
+            width: 400px;
+        }
+    </style>
+</head>
+
+<body>
+    <!--
+    1) tre colonne                 30%         |    30%       |      30%
+                                 foto              foto            foto
+    foto con grandezza di di 200px 
+    2° foto centrata 
+    3° foto allineata a destra 
+
+    2)titolo 2 con grandezza di 60px e colore rosso    = niki lauda
+
+    3)immagine arrotondata con margine superiore di 200px
+    grandezza immagine di 400px
+
+    -->
+
+    <!--1) tre colonne                 30%         |    30%       |      30%
+                                 foto              foto            foto
+    foto con grandezza di di 200px 
+    2° foto centrata 
+    3° foto allineata a destra -->
+    <div class="tre-colonne">
+        <!--1°colonna-->
+        <div class="colonna" id="col1">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Niki_Lauda%2C_Bestanddeelnr_928-0040.jpg/250px-Niki_Lauda%2C_Bestanddeelnr_928-0040.jpg"
+                alt="">
+        </div>
+
+        <!--2°colonna-->
+        <div class="colonna" id="col2">
+            <img src="https://sp.yimg.com/ib/th/id/OIP.EsWBWRJlRuAGU-bm9lxiKAHaIR?pid=Api&w=148&h=148&c=7&rs=1" alt="">
+        </div>
+
+        <!--3°colonna-->
+        <div class="colonna" id="col3">
+            <img src="https://sp.yimg.com/ib/th/id/OIP.ry5hp5qNGndEZR4z5fP43wHaIG?pid=Api&w=148&h=148&c=7&rs=1" alt="">
+        </div>
+    </div>
+
+
+
+
+    <!-- 2)titolo 2 con grandezza di 60px e colore rosso    = niki lauda  -->
+    <h2>Niki Lauda</h2>
+
+
+
+    <!--  3)immagine arrotondata con margine superiore di 200px
+    grandezza immagine di 400px-->
+    <div>
+        <img id="img-arr"
+            src="https://sp.yimg.com/ib/th/id/OIP.5pOomkuenUABNVMzpZ71awHaEt?pid=Api&w=148&h=148&c=7&rs=1">
+    </div>
+</body>
+
+</html>

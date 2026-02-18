@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 6</title>
+    <style>
+        h4{
+            font-size: 50px ;
+        }
+
+        #img2{
+            border-left: 4px dashed red;
+        }
+
+        .due-colonne .colonna{
+
+            width: 40%;
+            display: inline-block;
+            
+        }
+
+        .colonna img{
+            width: 200px;
+            height: 200px;
+        }
+
+        #col2{
+            width: 45%;
+            display: inline-block;
+        }
+
+        #p-ultimo:hover{
+            background-color: red;
+            color: white;
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <!--
+    1)titolo4 con grandezza carattere di 50px                 = babbo natale
+    2)immagine con bordo sinistro tratteggiato di 4px rosso   = foto
+    3) lista   ordinata                                       = -24
+                                                                -25
+                                                                -26
+    4)due colonne                                             foto 40%   |    foto 45%
+      foto da 200px                                           babbo          natale
+                                                              corsivo         sottolineato
+    5) paragrafo                                              = descrzione
+    6) divisore 
+    7) paragrafo con fondo su passaggio mouse di               descrizione babbo natale e coca cola
+    colore rosso e colore testo bianco 
+  
+    -->
+</body>
+
+<!--1)titolo4 con grandezza carattere di 50px                 = babbo natale-->
+<h4>Babbo Natale</h4>
+<!--end p1-->
+
+<!--2)immagine con bordo sinistro tratteggiato di 4px rosso   = foto-->
+<img id="img2"
+    src="https://verobabbonatale.it/wp-content/uploads/2024/05/vero-babbo-natale.png" 
+    alt="">
+<!--end p2-->
+
+<!--3) lista  ordinata                                                = -24
+                                                                -25
+                                                                -26-->
+<ol>
+    <li>-24</li>
+    <li>-25</li>
+    <li>-26</li>
+
+</ol>
+<!--end p3-->
+
+<!-- 4)due colonne                                             foto 40%   |    foto 45%
+      foto da 200px                                           babbo          natale
+                                                              corsivo         sottolineato-->
+<div class="due-colonne">
+    <!--colonna 1-->
+    <div class="colonna">
+        <img src="https://www.ilpuntoquotidiano.it/alboscuole/wp-content/uploads/2018/12/babbonatale.jpg" alt="">
+        <i>Babbo</i>
+    </div>
+
+    <!--colonna 2-->
+    <div class="colonna" id="col2">
+        <img src="https://www.pingusenglish.it/blog/wp-content/uploads/2019/12/babbo-natale-1200x675.jpg" alt="">
+        <u>Natale</u>
+    </div>
+</div>
+<!--end p4-->
+
+<!-- 5) paragrafo                                              = descrzione-->
+ <p>
+    Babbo Natale è un personaggio presente in molte culture della tradizione natalizia della civiltà occidentale, oltre che in Giappone e in altre parti dell'Asia orientale. Viene rappresentato come un uomo anziano e corpulento vestito con giacca, pantaloni e cappello rossi con bordi di pelo bianco, che viaggia per tutto il mondo e distribuisce regali ai bambini buoni solitamente la notte della vigilia di Natale come vuole la leggenda.
+ </p>
+ <!--end p5-->
+
+<!-- 6) divisore -->
+ <hr>
+ <!--p6-->
+
+<!--  7) paragrafo con fondo su passaggio mouse di               descrizione babbo natale e coca cola
+    colore rosso e colore testo bianco -->
+    <p id="p-ultimo">
+
+        Coca-Cola non ha inventato Babbo Natale, ma ha contribuito in modo fondamentale a creare l'immagine moderna del personaggio con le sue campagne pubblicitarie a partire dal 1931. L'illustratore Haddon Sundblom disegnò Babbo Natale per le pubblicità natalizie dell'azienda, raffigurandolo come un uomo allegro, paffuto, con barba bianca e abito rosso bordato di pelliccia, facendolo diventare un'icona globale.  
+        Contributo di Coca-Cola: L'azienda ha utilizzato l'immagine di Babbo Natale in modo costante e coerente, associandolo al Natale e creando un legame indissolubile tra il personaggio e il marchio attraverso le pubblicità. 
+        Ruolo dell'illustratore: Haddon Sundblom ha creato un'icona riconoscibile in tutto il mondo, raffigurando un Babbo Natale amichevole e sorridente, spesso con una Coca-Cola in mano. 
+        Origini di Babbo Natale: La figura di Babbo Natale ha origini molto più antiche, che risalgono a tradizioni e leggende come quella di San Nicola. Sebbene esistessero già rappresentazioni di Babbo Natale vestito di rosso prima del 1931, le campagne di Coca-Cola hanno contribuito a rendere iconica questa immagine a livello globale. 
+        Successo del marketing: Le pubblicità hanno reso Babbo Natale un'icona pop, consolidando l'associazione tra la figura del personaggio e il periodo natalizio. 
+
+    </p>
+<!--end p7-->
+</html>

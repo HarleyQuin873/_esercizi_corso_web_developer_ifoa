@@ -1,0 +1,23 @@
+h6{
+    text-align: right;
+    position: relative;
+    right: 20px;
+}
+
+#div-img{
+    text-align: center;
+    margin-top: 40px;
+}
+
+#div-img img {
+    width: 200px;
+}
+
+p:hover{
+    color: red;
+    background-color: beige;
+}
+
+#img-2{
+    max-width: 200px;
+}

@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+}
+body{
+    background-color: blueviolet;
+}
+.colonna{
+    display: inline-block;
+    width: 49%;
+}
+
+.colonna:nth-child(1){
+    text-align: right;
+}

@@ -1,0 +1,96 @@
+.colonna{
+    display: inline-block;
+     background-size: cover;
+    background-position: center;
+    width: 50%;
+}
+
+.due-colonne {
+    display: flex;
+}
+
+/* .due-colonne .colonna {
+    /* flex: 1; ognuna prende lo spazio disponibile 
+    background-size: cover; per immagini 
+    background-position: center;
+} */
+.contenitore-menu li {
+    margin-top: 20px;
+}
+
+.contenitore-menu{
+    background-color: black;
+    color: white;
+    position: fixed;
+     top: 0;
+    bottom: 0;
+    left: 0;
+    width: 300px;
+}
+
+.contenitore-menu a {
+    color: #FFF;
+    font-size: 28px;
+    text-decoration: none;
+}
+.contenitore-menu a:hover {
+    text-decoration: underline;
+}
+
+/* .contenitore-menu ul li{
+    color: white;
+} */
+
+.due-colonne.bella .colonna:nth-child(1){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/0/06/Belle_Disney.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 800px; /* altezza minima */
+    
+}
+
+.due-colonne.pocahontas .colonna:nth-child(1){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/c/c0/Pocahontas_Disney_1.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 800px; /* altezza minima */
+    
+}
+
+.due-colonne.addormentata .colonna:nth-child(1){
+    background-image: url("https://www.cameralook.it/web/wp-content/uploads/2014/05/aurora-di-la-bella-addormentata-nel-bosco.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 800px; /* altezza minima */
+    
+}
+
+
+
+
+
+#pocahontas{
+    background-image:url("https://upload.wikimedia.org/wikipedia/it/c/c0/Pocahontas_Disney_1.png");
+     background-size: cover;
+    background-position: center;
+    min-height: 800px; /* altezza minima */
+}
+
+.pulsante-menu {
+    display: none;
+}
+
+@media screen and (min-width: 768px) {
+    .pulsante-chiusura {
+        display: none;
+    }
+}
+
+.due-colonne.home .colonna:nth-child(1){
+    background-image: url("https://m.media-amazon.com/images/M/MV5BNjBlZjMwNGQtOTdlMy00Mzg5LWIzNDQtMzM3YWVhNmQyYTdmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg");
+}
+
+.due-colonne .colonna:nth-child(2) p{
+   text-align: center;
+}
+

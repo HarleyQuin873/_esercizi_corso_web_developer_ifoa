@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 3</title>
+</head>
+<body>
+    <!--
+    1) colonne con due 
+       immagini centrate con 
+       larghezza di 300px                      = foto + foto
+    2) titolo 3 colore rosso                   = primo prezzo
+    3) immagine centrata con margine
+       di 400 px                               =  foto
+    4) paragrafo con fondo giallo
+       e rientro sinistro e destro
+       di 200px                                = descrizione
+    5) lista centrata con punti 
+       elencati allineati a sinistra 
+       3° e 4° elemento con sottolineatura     = sede di bari
+                                                 sede di ceglie
+                                                 sede di ruvo
+                                                 sede di corato
+                                                 sede di trani
+    6) titolo 5 con spaziatura di 40px         = fine
+    -->
+
+    <div >
+        <!--1° colonna-->
+        <div style="width: 49%; text-align: right;display: inline-block;">
+            <img 
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm7JKZ8BO9in31s2Sa6t_4dA7542BuLfUr4w&s" 
+                alt=""
+                width="300px">
+        </div>
+
+        <!-- 2° colonna-->
+        <div style="width: 49%; text-align: left;display: inline-block;"">
+
+            <img 
+                src="https://www.salepepe.it/files/2016/05/etichetta_primo_prezzo.jpg" 
+                alt=""
+                width="300px">
+        </div>
+    </div>
+
+    <h3 style="color: red;">Primo prezzo</h3>
+
+    <div>
+        <img 
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6iMqkmzaB2WcZyKNaK9zxOnUbSI2Otx9Zsw&s" 
+            alt=""
+            style="margin:400px">
+    </div>
+
+    <p style="background-color: yellow; padding-left: 200px; padding-right: 200px;">
+        I prodotti a "primo prezzo" sono le linee di prodotti di marca del supermercato con il prezzo più basso all'interno di ogni categoria. Sono una risposta strategica dei supermercati alla convenienza dei discount, offrendo prodotti economici che hanno un prezzo in linea con quelli dei discount. La loro descrizione si lega a un modello di "marca privata" che punta a offrire un buon rapporto qualità-prezzo. 
+    </p>
+
+    <div style="text-align: center;">
+        <ul style="display: inline-block; text-align: left;">
+
+            <li>sede di Bari</li>
+            <li>sede di Ceglie</li>
+            <li>sede di Ruvo</li>
+                <li><u>sede di Corato</u></li>
+                <li><u>sede di Trani</u></li>     
+        </ul>
+    </div>
+    
+
+    <h5 style="letter-spacing: 40px;">FINE</h5>
+</body>
+</html>

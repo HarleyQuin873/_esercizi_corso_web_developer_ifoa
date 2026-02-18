@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio3</title>
+    <style>
+
+        .due-colonne .colonna{
+            display: inline-block;
+            width: 49%;
+
+        }
+
+        .tre-colonne .colonna{
+            display: inline-block;
+            width: 33%;
+        }
+
+        #div1-col1{
+            background-color: yellow;
+           
+        }
+
+        #div1-col2{
+            background-color: red;
+           
+        }
+        img{
+            width:200px;
+            height:200px
+        }
+
+        #div2 .colonna{
+            display: inline-block;
+            width: 33%;
+
+        }
+        
+
+        #div2-col1{
+
+            background-color: pink;
+        }
+
+        #div2-col2{
+
+            background-color: yellow;
+        }
+        #div2-col3{
+            background-color: blue;
+
+        }
+
+        #div-img{
+            text-align: center;
+            margin:100PX;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    1)due colonne   foto messi | foto ronaldo
+    1° fondo giallo
+    2° fondo rosso
+    2)tre colonne      foto ancelotti | foto spalletti |  foto mourigno
+    1° fondo rosa
+    2° fondo giallo
+    3° fondo blu
+
+    3) separatore
+    4) immagine centrata con margine 100px     foto calcio
+
+    -->
+
+    <!--1)due colonne   foto messi | foto ronaldo
+    1° fondo giallo
+    2° fondo rosso-->
+    <div  class="due-colonne">
+        <div id="div1-col1" class="colonna">
+            <img  
+                src="https://wallpapercave.com/wp/wp11863886.jpg" 
+                alt="">
+        </div>
+        <div class="colonna" id="div1-col2">
+            <img  
+                src="https://s.yimg.com/fz/api/res/1.2/Jt9cr4h.rvEBVKBcLV1WuA--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0yMjA7cT04MDt3PTIyMA--/https://s.yimg.com/zb/imgv1/8c01e15b-25b8-3bd9-94be-c5d1b45c9a75/t_500x300" 
+                alt="">
+        </div>
+    </div>
+
+
+
+    <!-- 2)tre colonne      foto ancelotti | foto spalletti |  foto mourigno
+    1° fondo rosa
+    2° fondo giallo
+    3° fondo blu-->
+    <div class="tre-colonne">
+        <div class="colonna" id="div2-col1">
+            <img src="https://s.yimg.com/fz/api/res/1.2/QJBffZRiGexHOemB8xiRLQ--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpbGw7aD0yMjA7cT04MDt3PTE2NQ--/https://s.yimg.com/zb/imgv1/6f1e8295-5b5b-3017-a35a-d8b5dfec4003/t_500x300" alt="">
+        </div>
+        <div class="colonna" id="div2-col2">
+            <img src="https://s.yimg.com/zb/imgv1/07c4dda6-f237-3d54-a13e-2b29686755d5/t_500x300" alt="" id="div2-col2">
+        </div>
+        <div class="colonna" id="div2-col3">
+            <img src="https://s.yimg.com/zb/imgv1/dca149cf-291d-3244-b11d-52db3ffbc686/t_500x300" alt="" id="div2-col3">
+        </div>
+    </div>
+
+    <!--3) separatore-->
+    <hr>
+
+    <!--   4) immagine centrata con margine 100px     foto calcio-->
+       <div id="div-img">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.StJiS2xj1QXwidPZ-P0isAHaE8?pid=Api&P=0&h=180" alt="">
+       </div>
+    
+</body>
+</html>

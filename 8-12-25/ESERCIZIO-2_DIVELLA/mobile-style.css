@@ -1,0 +1,42 @@
+@media screen and (max-width: 768px) {
+    .contenitore-menu{
+        display: none;
+        z-index: 2;
+    }
+
+    .pulsante-chiusura{
+        /* display: inline-block; */
+        position: absolute;
+        right: 0;
+        padding: 4px 9px;
+        background: black;
+        border: 2px solid white;
+    }
+
+    .contenitore{
+        margin-left: 0;
+    }
+
+    .contenitore p{
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .pulsante-menu{
+        display: inline-block;
+        position: fixed;
+        text-decoration: none;
+        background-color: white;
+        color: black;
+        border: 2px solid black;
+        padding: 4px 20px;
+        z-index: 1;
+       
+    }
+
+    #menu:target{
+        display: block;
+    }
+
+
+}

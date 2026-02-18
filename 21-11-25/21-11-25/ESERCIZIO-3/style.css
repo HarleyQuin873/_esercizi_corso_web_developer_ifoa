@@ -1,0 +1,49 @@
+h3{
+    text-align: center;
+}
+
+.tre-colonne .colonna{
+    display: inline-block;
+    width: 30%;
+    background-color: yellow;
+}
+
+.quattro-colonne .colonna{
+    display: inline-block;
+    width: 20%;
+    background-color: pink;
+    font-size: 28px;
+    border-right:2px solid black ;
+}
+
+.tre-colonne .colonna:nth-child(2){
+    width: 50%;
+}
+
+.tre-colonne .colonna:nth-child(3){
+    width: 10%;
+}
+
+.quattro-colonne .colonna:nth-child(3){
+    width: 40%;
+}
+
+.quattro-colonne .colonna:nth-child(4){
+    width: 10%;
+}
+
+#div-img{
+    text-align: center;
+
+}
+
+#img-5{
+    height: 400px;
+    width: 400px;
+    border-top-right-radius:20px ;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+}

@@ -1,0 +1,134 @@
+.copertina{
+    display: inline-block;
+    width: 33%;
+    height: 100vh;
+    /* top: 0; */
+    background-image: url("https://fabiodeluca.net/wp-content/uploads/2017/06/Steve-Jobs.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    top: 0;
+    position: relative;
+}
+.copertina h2,
+.copertina h3{
+    font-size: 40px;
+    position: absolute;
+    background-color: black;
+    /* display: inline-block; */
+    text-align: center;
+    color: white;
+     /* padding: 20px 20px; */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-name: ingresso;
+    animation-duration: 0.8s;
+    animation-timing-function: linear;
+}
+.copertina h2{
+    background-color:red;
+    /* z-index: 1; */
+}
+.copertina h3{
+    z-index: 1;
+}
+.copertina h2{
+    z-index: -1;
+}
+.copertina:hover h3{
+    z-index: -1;
+}
+.copertina:hover h2{
+    z-index: 1;
+}
+body{
+    margin: 0;
+}
+@keyframes ingresso {
+    from{
+        top: 0;
+        opacity: 0;
+    }
+    to{
+        top: 50%;
+        opacity: 1;
+    }
+}
+
+.menu{
+    /* top: 0; */
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    background-color: white;
+    border: 1px solid;
+    z-index: 1;
+}
+
+.menu ul{
+    list-style-type:none;
+}
+.menu ul li{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.menu ul li a{
+
+    padding: 4px 16px;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+    transition: border-radius 0.4s linear;
+}
+.menu ul li a:hover{
+    border-radius: 30px;
+    color: red;
+    text-decoration: underline;
+}
+
+.contenitore{
+    margin-left: 100px;
+     position: relative; 
+}
+
+.menu ul li::before{
+    content:"";
+    background-image: url("https://www.svgrepo.com/show/533610/arrow-right.svg");
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 10px;
+    position: relative;
+    top: 4px;
+
+}
+
+
+
+
+.copertina:nth-child(2){
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS03Mv1inT8L0Nws2Eb9MjNVUFJDSejC31iAFYy8k1c2bLluDYxKQJsssHdpbZ4mSqXudQ5jDvAHjpGBSXECPymgmZQyZmV7pvIe3cHvA&s=10");
+}
+.copertina:nth-child(3){
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhOjm1S6UfcX3hhCqpOvOIaBmoC2iiR-MbwdbocpBfuS9u--zmg_jSD9NgnlmO9JCRISRyG6PLTTRsquZ_KnwKASuhWEJRXlyvhzdsSG0&s=10");
+}
+.copertina:nth-child(1):hover{
+    background-image: url("https://static.wikia.nocookie.net/ipod/images/c/cb/Jobs_hero20110329.png/revision/latest/thumbnail/width/360/height/450?cb=20200202110213");
+}
+.copertina:nth-child(2):hover{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg");
+}
+.copertina:nth-child(3):hover{
+
+    background-image: url("https://www.fastweb.it/var/storage_feeds/CMS/articoli/244/244ddcc0c817d6b0fd2380bbdc1a5696/640x360.jpg");
+}
+h2{
+    background-color: red;
+}
+
+
+
+

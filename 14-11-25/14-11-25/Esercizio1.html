@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h3{
+            text-align: center;
+            font-size: 68px;
+        }
+
+        #div-img{
+            text-align: center;
+            margin-top: 20%;
+        }
+
+        .due-colonne .colonna{
+             width: 40%;
+        }
+        
+        .colonna{
+            display: inline-block;
+             width: 300px;
+            height: 300px;
+        }
+
+        p{
+            text-align: center;
+            margin-left:100px ;
+            margin-right: 100px;
+            margin-top: 100px;
+        }
+
+        #lista{
+            text-align: center;
+            background-color: yellow;
+            padding: 40px ;
+            display: inline-block;
+        }
+
+        #div-lista{
+            text-align: center;
+        }
+
+        .colonna img{
+            width: 300px;
+            height: 300px;
+        } 
+    </style>
+</head>
+<body>
+    <!-- 
+    1) titolo3 centrato con grandezza carattere di 68px                        = EDISON
+    2) immagine centrata con margine superiore di 20%                          = foto
+    3) due colonne con foto di grandezza 300px                                 =  foto 40%   |   foto 40%
+    4) paragraFO CENTRATO con margine laterale e superiore di 100px            = descrizione
+    5) lista ordinata con elenco centrato e fondo giallo con rientro di 40 px  = lista figli
+    -->
+    
+    <!--  1) titolo3 centrato con grandezza carattere di 68px                        = EDISON-->
+      <h3>Thomas Edison</h3>
+
+    <!--2) immagine centrata con margine superiore di 20%                          = foto-->
+    <div id="div-img">
+        <img src="https://s.yimg.com/zb/imgv1/1d045e33-f2dc-3afb-910d-d419322eb466/t_500x300" alt="">
+    </div>
+
+
+    <!-- 3) due colonne con foto di grandezza 300px                                 =  foto 40%   |   foto 40%-->
+    <div class="due-colonne">
+        <!--1° colonna-->
+        <div class="colonna">
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.Wgq1BLDDdZsWq9A5tqTPCwHaES?pid=Api&P=0&h=180" alt="">
+        </div>
+
+        <!--2° colonna-->
+        <div class="colonna">
+
+            <img src="https://tse4.mm.bing.net/th/id/OIP.qeOL3RJUGH1pjIFum27owQHaEK?pid=Api&P=0&h=180" alt="">
+        </div>
+    </div>
+
+    <!-- 4) paragraFO CENTRATO con margine laterale e superiore di 100px            = descrizione  -->
+     <p>
+        Thomas Alva Edison (Milan, 11 febbraio 1847 – West Orange, 18 ottobre 1931) è stato un inventore e imprenditore statunitense.
+        Firma di Thomas Edison
+        Fu il primo intellettuale che seppe applicare i principi della produzione di massa al processo dell'invenzione. Era considerato uno dei più prolifici progettisti del suo tempo, avendo ottenuto il record di 1 093 brevetti registrati a suo nome, in tutto il mondo, inclusi Stati Uniti, Italia, Regno Unito, Francia e Germania.
+        Diede origine alla Motion Picture Patents Company (più nota come Edison Trust), compagnia formata dall'unione delle nove maggiori case di produzione cinematografiche dell'epoca. La rivista statunitense Life, in un'edizione speciale doppia, mise Edison al primo posto tra le "100 persone più importanti negli ultimi 1000 anni", evidenziando che la lampada a incandescenza "illumina il mondo". Sebbene altri, Heinrich Göbel e Alessandro Cruto nel 1880, l'avessero preceduto con minor successo, Edison riuscì a commercializzare e diffondere la lampada a incandescenza. Edison fu anche protagonista della cosiddetta guerra delle correnti per il controllo del mercato mondiale dell'energia elettrica, che lo oppose a George Westinghouse e Nikola Tesla.
+     </p>
+
+     <!--  5) lista ordinata con elenco centrato e fondo giallo con rientro di 40 px  = lista figli-->
+       <div id="div-lista">
+            <ol id="lista">
+                <li> Charles Edison</li>
+                <li>Theodore Miller Edison</li>
+            </ol>
+       </div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+.menu{
+    width: 200px;
+    position: fixed;
+    height: 100vh;
+    left: 0;
+    display: inline-block;
+    background-color: white;
+    border: 2px solid bl;
+    z-index: 1;
+}
+.menu ul{
+    list-style-type: none;
+}
+.menu ul li{
+    margin-top: 20px;
+    margin-bottom: 20px;  
+}
+.menu ul li a{
+    text-decoration:none;
+    color: black;
+    border: 1px solid black;
+    padding: 4px 15px;
+    /* margin-top: 20px;
+    margin-bottom: 20px; */
+}
+.menu ul li a:hover{
+    border-radius: 30px;
+    border: 2px solid red;
+    text-decoration: underline;
+    color: red;
+}
+.contenitore{
+    margin-left: 200px;
+}
+.copertina{
+    position: relative;
+    width: 33%;
+    height: 100vh;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU6FyL2QATkkzfm-sMb3UbymK36hqLEFf0pQaSn08UcGJDJtenbXQ3cHc0N-2eI0ixKmAyRyvymHSH2xA-cYmFHv9qweKRh42dmdX4YXs&s=10");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-block;
+}
+.copertina h2,
+.copertina h3{
+    position: absolute;
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 10px 10px;
+     font-size: 30px;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     animation-name: ingresso;
+     animation-duration: 0.8s;
+     animation-timing-function: linear;
+}
+
+@keyframes ingresso {
+    from{
+        top: 0;
+        opacity: 0;
+    }
+    to{
+        top: 50%;
+        opacity: 1;
+    }
+    
+}
+.copertina.bill-gates{
+    background-image: url("https://image.cnbcfm.com/api/v1/image/107300149-1694619484044-gettyimages-1662848092-AI_CEOs_512_091323.jpeg?v=1694619529&w=800&h=600&ffmt=webp");
+}
+.copertina.elon-musk{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/c/cb/Elon_Musk_%2854816836217%29_%28cropped1%29.jpg");
+}
+.copertina h2{
+    z-index: 1;
+}
+.copertina:nth-child(1):hover{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Steve_Jobs.jpg/250px-Steve_Jobs.jpg");
+}
+.copertina:nth-child(2):hover{
+    background-image: url("https://www.vita.it/wp-content/uploads/2025/11/Bill-Gates.-Foto-Jason-Redmond-Associated-PressLaPresse.jpg");
+}
+.copertina:nth-child(3):hover{
+    background-image: url("https://images.treccani.it/ext-tool/extra/images/d/dd/dda6c93f5e368b3f253ebab4ac974d84.jpg");
+}
+.copertina h3{
+    background-color: red;
+}
+.copertina h3{
+    z-index: -1;
+}
+
+.copertina:hover h2{
+    z-index: -1;
+}
+
+.copertina:hover h3{
+    z-index: 1;
+}

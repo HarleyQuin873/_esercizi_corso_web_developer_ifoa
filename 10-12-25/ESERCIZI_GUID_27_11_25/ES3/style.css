@@ -1,0 +1,42 @@
+.copertina{
+    /* width: 100%; */
+    height: 100vh;
+    top: 0;
+    background-image: url("https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/tony-stark-s-eyes-are-barely-visible-under-his-iron-man-mask-in-bright-red-marvel-art.jpg?w=1600&h=900&fit=crop");
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 0;
+}
+.colonna{
+    width: 49%;
+    display: inline-block;
+    height: 100vh;
+    top: 0;
+    position: relative;
+}
+.colonna h1{
+    background-color: black;
+    color: white;
+    /* border: 5px solid white; */
+    left: 50%;
+    top: 50%;
+    position: absolute;
+    z-index: 1;
+    padding: 10px 10px;
+}
+.colonna h4{
+    color: white;
+    /* background-color: black; */
+    z-index: -1;
+    position: absolute;
+}
+.colonna h1:hover{
+    border: 5px solid white;
+}
+
+.colonna h1:hover +h4{
+ z-index: 1;
+}
+body{
+    margin: 0;
+}

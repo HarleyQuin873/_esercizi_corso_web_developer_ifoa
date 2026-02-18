@@ -1,0 +1,110 @@
+.div-h1-c {
+    margin: 0;                 /* niente margini */
+    margin-top: 10px; /* distanza dal bordo superiore della colonna */
+}
+
+.sotto.sx {
+    flex: 50%;
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/b/b5/Ariel_sirenetta.png");
+    background-size: cover;
+    background-position: top;
+    display: flex;          /* per posizionare il div-h1-c */
+    justify-content: flex-end; /* allinea il div-h1-c a destra */
+    align-items: flex-start;   /* in alto */
+    padding: 0;             /* distanza dai bordi */
+}
+
+hr {
+    width: 100%;          /* occupa tutta la larghezza della colonna */
+    border: none;         /* rimuove bordo di default */
+    border-top: 2px solid black; /* linea visibile, bianca su sfondo scuro */
+    margin: 0;            /* niente margini automatici */
+}
+
+.div-h1-c h1 {
+    background-color: #000;  /* sfondo nero solo attorno al testo */
+    color: #FFF;             /* testo bianco */
+    margin: 0;               /* nessun margine */
+    display: inline-block;   /* occupa solo lo spazio del testo */
+     padding: 4px 10px; 
+}
+
+.colonna2 h1 {
+    position: static;       /* rimuove absolute */
+    /* margin: 0 0 10px 0;     spazio sotto il titolo */
+    top:0%;
+      margin: 0;              /* nessuno spazio sopra o sotto */
+    background-color: #000; 
+    color: #FFF;
+    display: inline-block;  /* sfondo si adatta al testo */
+     padding: 4px 10px; 
+    
+}
+
+.div-2-cenerentola{
+
+    text-align: center;
+}
+.div-cenerentola{
+    text-align: center;    
+}
+
+p{
+    text-align: center;
+}
+
+#img-2{
+     margin-top: 0px;
+     margin: 50px;  
+     width: 200px;
+    height: 300px;
+} 
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTENITORE PRINCIPALE */
+.due-colonne {
+    display: flex;
+    height: 100vh;
+}
+
+/* COLONNE PRINCIPALI */
+.colonna {
+    height: 100%;
+}
+
+/* COLONNA 1: divisa in due sotto-colonne */
+.colonna1 {
+    flex: 60%;
+    display: flex; /* permette le sotto-colonne */
+}
+
+/* COLONNA 2 */
+.colonna2 {
+    flex: 40%;
+    position: relative;
+    padding: 0px;  /* 20px;*/
+}
+
+.sotto-colonne {
+    display: flex;
+    flex-direction: column; /* disposti in verticale */
+    height: 100%;
+    width: 100%;
+}
+
+/* COLONNA SFONDO */
+.sotto.sx {
+    flex: 50%;
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/b/b5/Ariel_sirenetta.png");
+    background-size: cover;
+    background-position: top;
+}
+
+/* COLONNA TESTO */
+.sotto.dx {
+    flex: 50%;
+}

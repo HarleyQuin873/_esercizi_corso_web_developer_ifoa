@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    background-color: #000;
+}
+.colonna {
+    display: inline-block;
+    width: 33%;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+.colonna:nth-child(1) {
+    background-image: url('https://m.media-amazon.com/images/S/pv-target-images/16627900db04b76fae3b64266ca161511422059cd24062fb5d900971003a0b70._SX1080_FMjpg_.jpg');
+}
+.colonna:nth-child(2) {
+    background-image: url('https://pad.mymovies.it/filmclub/2015/11/022/locandina.jpg');
+}
+.colonna:nth-child(3) {
+    background-image: url('https://media.gqitalia.it/photos/67eeac949edf95a3a9de295b/4:3/w_2560%2Cc_limit/MCDJOWI_EC019.jpg');
+}
+h1 {
+    background-color: #000;
+    color: #FFF;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 4px 20px;
+}

@@ -1,0 +1,46 @@
+@media screen and (max-width: 768px) {
+    .contenitore-menu{
+        display: none;
+    }
+    .contenitore{
+        /* left: 0;
+        position: absolute; */
+        margin-left: 0;
+    }
+    /* .contenitore img{
+        left: 0;
+    } */
+    .contenitore p{
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .pulsante-menu{
+        display: inline-block;
+        background-color: white;
+        text-decoration: none;
+        color: black;
+        position: fixed;
+        border: 2px solid black;
+        padding: 4px 10px;
+        z-index: 1;
+    }
+    #menu:target{
+        display: block;
+    }
+    .contenitore-menu{
+        z-index: 2;
+    }
+    .pulsante-chiusura{
+        /* display: inline-block; */
+        background-color: black;
+        color: white; 
+        position: absolute;
+        padding: 4px 9px;
+        right: 0;
+        /* top: 10px; */
+        border: 2px solid white;
+        /* z-index: 1; */
+
+    }
+    
+}

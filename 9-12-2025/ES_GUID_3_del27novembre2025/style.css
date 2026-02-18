@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+}
+.copertina{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBQ1KKTxckT1hqiRvz6H4Yhr5EAjQUQlQYpQ&s");
+    /* height: 100vh; */
+    top: 0;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+h1,h4{
+    color: white;
+}
+.colonna{
+    display: inline-block;
+    width: 48%;
+    position: relative;
+    height: 100vh;
+}
+.colonna h1{
+    position: absolute;
+    background-color: black;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 8px 20px;
+}
+h4{
+    text-align: center;
+    position: relative;
+    z-index: -1;
+}
+h1:hover{
+    border: 4px solid white;
+}
+h1:hover +h4{
+    z-index: 1;
+}

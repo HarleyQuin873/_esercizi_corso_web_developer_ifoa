@@ -1,0 +1,22 @@
+.due-colonne .colonna{
+    display: inline-block;
+    width: 50%;
+}
+
+.due-colonne .colonna-2{
+    width: 40%;
+}
+
+.due-colonne .colonna:first{
+    width: 33%;
+}
+
+.due-colonne .colonna{
+    display: inline-block;
+    width: 50%;
+}
+
+.due-colonne .colonna-40{
+    width: 40%;
+}
+

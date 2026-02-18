@@ -1,0 +1,100 @@
+h3{
+    color: red;
+    transition: color 2s linear;
+}
+
+h3:hover{
+    color: green;
+    
+}
+
+.colonna{
+    display: inline-block;
+}
+/*punto 2*/
+.tre-colonne.cont-1 {
+    background-color: yellow;
+}
+
+.tre-colonne .colonna:nth-child(1){
+    width: 30%;
+}
+
+.tre-colonne .colonna:nth-child(2){
+    width: 15%;
+}
+
+.tre-colonne .colonna:nth-child(3){
+    width: 40%;
+}
+
+.tre-colonne .colonna:nth-child(1) img{
+    width: 200px;
+    height: 200px;
+}
+
+.tre-colonne .colonna:nth-child(2) img{
+   width: 100px;
+    height: 100px;
+}
+
+.tre-colonne .colonna:nth-child(3) img{
+  width: 200px;
+    height: 200px;
+}
+
+/*fine punto 2*/
+
+
+/*punto 3*/
+.tre-colonne.cont-2{
+    background-color: pink;
+}
+
+.tre-colonne.cont-2 .colonna:nth-child(1){
+    width: 40%;
+    background-color: pink; 
+}
+
+.tre-colonn.cont-2 .colonna:nth-child(2){
+    width: 20%;
+    background-color: pink;
+}
+
+.tre-colonne.cont-2 .colonna:nth-child(3){
+    width: 32%;
+     background-color: pink; 
+}
+
+.tre-colonne.cont-2 .colonna:nth-child(1) img{
+     width: 100px;
+    height: 100px;
+}
+
+.tre-colonne.cont-2 .colonna:nth-child(3) img{
+    width: 200px;
+    height: 100px;
+}
+
+/*fine punto 3*/
+
+
+/* punto 5*/
+.due-colonne.cont-3{
+    color: grey;
+}
+
+.due-colonne.cont-3 .colonna:nth-child(1){
+    width: 30%;
+}
+
+.due-colonne.cont-3 .colonna:nth-child(2){
+    width: 60%;
+}
+
+body{
+    color: white;
+    background-color: black;
+}
+/*end punto5*/
+

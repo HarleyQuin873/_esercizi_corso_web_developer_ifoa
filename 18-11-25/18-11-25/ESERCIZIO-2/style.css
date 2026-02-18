@@ -1,0 +1,32 @@
+b + img {
+     /* height:300px;
+    width:300px;
+    display: none; */
+    width: 0;
+    transition: width 2s linear;
+}
+
+b {
+    padding: 4px 20px;
+    border-radius: 30px;
+    background-color: yellow;
+    width:  0%;
+}
+
+b:hover+img{
+    display: block;
+    width: 500px;
+    
+
+}
+i{
+    font-size: 20px;
+    transition: font-size 2s 
+    ease;
+     /* transition: display 2s linear;  */
+ }
+
+ i:hover{
+    font-size: 60px;
+ }
+

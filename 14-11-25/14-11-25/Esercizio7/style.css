@@ -1,0 +1,20 @@
+/* p{
+    background-color: red;
+} */
+ h4{
+    font-size: 40px;
+    padding: 40px;
+    font-style: italic;
+ }
+
+ #img-1{
+    padding-left: 80px;
+    padding-right:80px ;
+    background-color: yellow;
+ }
+
+ p{
+    background-image: url("https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz9K4cZfto6RtyekhnYiwGBnaXPhGMhXM0YxsaBqWEyv_fpbDFmu9zyZs1zp5YC8L8oWOz-n5Mzs4Ro5JGWqQULyQuYNpuusWurkBruDAJJQIJdSbZYYmZqMachRWt24Czktno6bA=s294-w294-h220-n-k-no");
+    background-size: contain;
+    height: 450px;
+ }

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        p{
+            background-color: pink;
+            margin-bottom: 250px;
+        }
+        b{
+            background-color: antiquewhite;
+            color: black;
+            position: relative;
+         /*   left: 10px;  /* aggiungo da sinistra 10 px e quindi la scritta Davide viene spostata a destra */
+
+         
+           right:10px; /* spingo da destra l'elemento di 10 px*/
+           bottom: -10px; /*lo tira verso il basso se è negativo, se è positivo*/
+         /* top: -10px; /*se è positivo il valore sto spingendo da sopra verso sotto, se è negativo sto tirando dal basso verso l'alto*/
+          background-color: antiquewhite;
+
+        }
+        span{
+            background-color: black;
+            color: white;
+            border-radius: 4px;
+            padding: 4px 20px;
+            position: relative;
+        }
+        i{
+            position: absolute;
+            top: -6px;
+            background-color: red;
+        }
+        a{
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+        div::after{
+
+            content: "Promo";
+            background-color:yellow;
+            color: black;
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            font-weight: 600;
+            padding: 4px 20px;
+            transition: background-color 2s ease;
+        }
+        div{
+            position: relative;
+            display: inline-block;
+        }
+        div:hover::after {
+            content: "Scopri di più";
+            background-color: blue;
+            color: white
+        }
+        
+    </style>
+</head>
+<body>
+    <p>Ciao <b>Davide</b> siamo in classe da IFOA</p>
+
+    <span>Compralo subito <i>20% di sconto</i></span>
+
+    <a href="#">torna su</a>
+    <br>
+    <hr>
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzd77_-8foI13jX4XJi9LszIPyIPimSvrci9MzaRkOmO2BmrREjGf2NonFI6LB7ubaTTdtjPY6WAc-XFfq5T7YLqK7xN8FaX6Km5MOEDw&s=10" alt="">
+    </div>
+
+    
+    
+</body>
+</html>

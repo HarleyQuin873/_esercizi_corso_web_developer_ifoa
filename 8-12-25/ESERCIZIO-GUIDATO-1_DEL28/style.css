@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+.colonna{
+    position: relative;
+    display: inline-block;
+    width: 33%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+h1{
+    color: white;
+    background-color: black;
+    padding: 4px 20px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%, -50%);
+}
+
+
+
+.tre-colonne .colonna:nth-child(1){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/d/d6/Avatar_-_Fuoco_e_cenere.jpg");
+}
+
+.tre-colonne .colonna:nth-child(2){
+    background-image: url("https://pad.mymovies.it/filmclub/2015/11/022/coverlg_home3.jpg");
+}
+
+.tre-colonne .colonna:nth-child(3){
+    background-image: url("https://images.squarespace-cdn.com/content/v1/574bec3527d4bdfe229ea099/1489660290520-KH54B0OS31UWVXV08PIL/john-wick-2.jpg?format=1500w");
+}
+

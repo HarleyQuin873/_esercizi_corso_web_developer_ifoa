@@ -1,0 +1,40 @@
+.menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 300px;
+    background: white;
+    border: 2px solid;
+}
+.due-colonne{
+    margin-left: 300px;
+}
+.colonna{
+    width: 49%;
+    display: inline-block;
+    height: 100vh;
+    position: relative;
+}
+.due-colonne .colonna p{
+    position: absolute;
+    top: 0;
+}
+.due-colonne .colonna img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+.contenitore{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+}
+.contenitore .due-colonne{
+    margin-left: 0;
+}
+
+.contenitore .due-colonne .colonna{
+ height: 200px;
+}

@@ -1,0 +1,38 @@
+.contenitore-menu{
+    top:0;
+    left: 0;
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    border-right: 1px solid blue; 
+    position: fixed;
+}
+.contenitore-menu ul{
+      list-style-type: none;
+   
+}
+.contenitore-menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 28px;
+}
+.contenitore-menu ul li a:hover{
+    text-decoration: underline;
+}
+.contenitore{
+    margin-left: 300px;
+    text-align: center;
+}
+.contenitore img{
+    width: 300px;
+}
+.contenitore p{
+    margin-left: 200px;
+    margin-right: 200px;
+}
+@media screen and (min-width: 768px) {
+    .pulsante-chiusura{
+        display: none;
+    }
+    
+}

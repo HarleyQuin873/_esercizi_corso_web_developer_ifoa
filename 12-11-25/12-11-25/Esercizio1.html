@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 1</title>
+    <style>
+        .due-colonne .colonna{
+
+            width: 49%;
+            display: inline-block;
+            background-color: pink;
+        }
+
+         .due-colonne .diverse{
+
+            width: 70%;
+            display: inline-block;
+    
+        }
+
+        img{
+            width: 200px;
+            height: 200px;
+        }
+        #seconda{
+            background-color: yellow;
+        }
+
+        #col3{
+
+            background-color: red;
+        }
+
+        #col4{
+
+            width: 20%;
+            background-color: blue;
+        }
+    </style>
+    <!--
+    1) due colonne      50%    |  50%
+    1° fondo rosa     foto200px| foto 200px
+
+    2) due colonne         70%     |   20%
+    1° fondo rosso      foto200px  |    foto200px
+    2° fondo blu
+    -->
+
+
+    <!--1) due colonne      50%    |  50%
+    1° fondo rosa     foto200px| foto 200px-->
+    <div class="due-colonne">
+        <!--1° colonna-->
+        <div class="colonna" >
+
+            <img src="https://t2.ea.ltmcdn.com/it/posts/8/0/9/elefante_dove_vive_caratteristiche_comportamento_e_curiosita_1908_orig.jpg" alt="">
+        </div>
+
+        <!--2° colonna-->
+        <div class="colonna" id="seconda">
+
+            <img src="https://tse4.mm.bing.net/th/id/OIP.K5gKwMtT40BEpqAEHWcnDgHaE6?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        </div>
+    </div>
+
+    <!--2) due colonne         70%     |   20%
+    1° fondo rosso      foto200px  |    foto200px
+    2° fondo blu-->
+    <div class="due-colonne diverse">
+          <!--1° colonna-->
+        <div id="col3" class="diverse">
+            <img src="https://cdn0.animalpedia.it/it/posts/8/0/9/perche_si_dice_avere_una_memoria_da_elefanti_1908_8_600.jpg" alt="">
+        </div>
+
+          <!--2° colonna-->
+        <div id="col4" class="diverse">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.pEgH_ZDbXzvcIQ9vWntqzgHaE6?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        </div>
+    </div>
+
+
+    
+</head>
+<body>
+    
+</body>
+</html>

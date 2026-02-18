@@ -1,0 +1,43 @@
+@media screen and (max-width: 768px) {
+    .contenitore-menu {
+        display: none;
+    }/*sul cel il menu non deve essere visibile
+    percè lo diventa quando si schiaccia il pulsante -ms-text-underline-position: che contiene l'ancoraggio
+    target al menu con quel id;*/
+    .contenitore {
+        margin-left: 0;
+    }
+    .contenitore p {
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .pulsante-menu {
+        display: inline-block;
+        color: #000;
+        text-decoration: none;
+        border: 2px solid #000;
+        background-color: #FFF;
+        padding: 4px 20px;
+        position: fixed;
+        z-index: 1;/*deve stare sopra la pagina il pulsante del menu*/
+    }
+    #menu:target {
+        display: block;
+    }
+    .contenitore-menu {
+        z-index: 2;/**allora il contenitore deve:
+
+✔ essere davanti a tutto, pulsante compreso
+✔ coprire la pagina
+✔ permettere che la X o i link siano cliccabili
+
+z-index: 2 → più alto del pulsante, quindi il menu si sovrappone.*/
+    }
+    .pulsante-chiusura {
+        position: absolute;
+        right: 0;
+        padding: 4px 9px;
+        background: #000;
+        border: 2px solid #ffffff;
+    }
+}

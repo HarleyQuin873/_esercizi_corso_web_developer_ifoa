@@ -1,0 +1,52 @@
+.contenitore-menu{
+    width: 300px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    border: 2px solid black;
+    background-color: black;
+     /* color: white; */
+}
+
+.contenitore-menu li{
+   
+    font-size: 28px;
+    margin-top: 20px;
+   
+
+}
+
+/* .contenitore-menu ul{
+     display: inline-block;
+} */
+
+.contenitore{
+    margin-left: 300px;
+    text-align: center;
+}
+
+.contenitore img{
+    width: 300px;
+}
+.contenitore p{
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.contenitore-menu a{
+    color: white;
+    text-decoration: none;
+
+}
+.contenitore-menu a:hover{
+    text-decoration: underline;
+}
+
+.pulsante-menu{
+    display: none;
+}
+
+@media screen and (min-width: 768px) {
+    .pulsante-chiusura{
+        display: none;
+    } 
+}

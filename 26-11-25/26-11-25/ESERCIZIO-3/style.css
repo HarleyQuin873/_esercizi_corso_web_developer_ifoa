@@ -1,0 +1,79 @@
+h2{
+    color: red;
+}
+
+.colonna{
+    display: inline-block;
+}
+
+.tre-colonne{
+    background-color: yellow;
+
+}
+
+.tre-colonne{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.tre-colonne .colonna:nth-child(1){
+    width: 30%;
+}
+
+.tre-colonne .colonna:nth-child(2){
+    width: 10%;
+}
+
+.tre-colonne .colonna:nth-child(3){
+    width: 40%;
+}
+.tre-colonne .colonna img{
+    width: 100px;
+    height: 100px;
+}
+
+.due-colonne{
+    /* animation: 3s linear 3 red; */
+    /* background-color: yellow; */
+    animation-name: prima;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-direction: alternate;
+}
+
+@keyframes prima {
+    from{
+        background-color: yellow;
+    }
+    to{
+
+        background-color: red;
+    }
+    
+}
+
+.due-colonne img{
+    width: 200px;
+    height: 200px;
+}
+
+.due-colonne .colonna:nth-child(1){
+    width: 40%;
+}
+
+.due-colonne .colonna:nth-child(2){
+    width: 30%;
+}
+
+#p-1{
+    border-left: 6px solid red;
+
+}
+
+#p-2{
+
+    color: green;
+}
+

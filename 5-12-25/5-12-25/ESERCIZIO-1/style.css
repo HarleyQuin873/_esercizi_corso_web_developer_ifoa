@@ -1,0 +1,86 @@
+h1{
+    text-align: center;  
+}
+.menu ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+.menu ul {
+    padding-left: 0;
+}
+h1, .menu {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.menu {
+    text-align: center;
+    top: 70px;
+    border: 2px solid #000;
+    background-color: #FFF;
+}
+
+.colonna {
+    display: inline-block;
+    width: 49.8%;
+    height: 100vh;
+}
+
+.colonna img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body {
+    margin: 0;
+}
+
+.menu a {
+    color: #000;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    font-weight: 700;
+}
+
+.cinque-colonne .colonna {
+    width: 19.7%;
+}
+
+#polo-nord{
+    text-align: center;
+}
+#polo-nord p{
+    margin-top: 10px;
+    margin-left: 500px;
+    margin-right: 500px;
+}
+#polo-nord img{
+    width: 400px;
+    height: 400px;
+    margin-top: 200px;
+}
+
+
+#polo-sud{
+    text-align: center;
+}
+
+#polo-sud p{
+    margin-top: 10px;
+    margin-left: 800px;
+    margin-right: 800px;
+}
+
+#polo-sud img{
+    width: 400px;
+    height: 400px;
+    margin-top: 200px;
+}
+
+/* .polo-a{
+    text-align: center;
+} */

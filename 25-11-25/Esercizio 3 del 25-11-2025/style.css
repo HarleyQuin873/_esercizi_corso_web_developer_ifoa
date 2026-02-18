@@ -1,0 +1,90 @@
+.colonna {
+    display: inline-block;
+}
+
+/* Punto 1 */
+.tre-colonne.punto-1 .colonna {
+    text-align: center;
+}
+.tre-colonne.punto-1 .colonna:nth-child(1) {
+    width: 20%;
+}
+.tre-colonne.punto-1 .colonna:nth-child(2) {
+    width: 30%;
+    color: red;
+}
+.tre-colonne.punto-1 .colonna:nth-child(3) {
+    width: 45%;
+}
+.tre-colonne.punto-1 .colonna:nth-child(3) img {
+    width: 200px;
+    height: 200px;
+}
+/* Fine - Punto 1 */
+
+
+/* Punto 2 */
+.tre-colonne.punto-2 .colonna:nth-child(1),
+.tre-colonne.punto-2 .colonna:nth-child(2) {
+    width: 30%;
+}
+.tre-colonne.punto-2 .colonna:nth-child(3) {
+    width: 10%;
+    background-color: yellow;
+    padding-bottom: 40px;
+}
+.tre-colonne.punto-2 .colonna img {
+    width: 150px;
+    height: 150px;
+}
+/* Fine - Punto 2 */
+
+
+/* Punto 3 */
+p {
+    text-align: center;
+    margin: 100px;
+    border: 4px dashed #000;
+}
+/* Fine - Punto 3 */
+
+
+/* Punto 4 */
+.due-colonne .colonna {
+    width: 49%;
+    text-align: center;
+}
+.due-colonne .colonna:nth-child(1) img {
+    width: 300px;
+    height: 300px;
+}
+.due-colonne .colonna:nth-child(2) img {
+    width: 300px;
+    height: 500px;
+}
+/* Fine - Punto 4 */
+
+
+/* Punto 6 */
+.tre-colonne.punto-6 .colonna {
+    width: 25%;
+}
+.tre-colonne.punto-6 .colonna:hover {
+    background-color: yellow;
+}
+/* Fine - Punto 6 */
+
+
+/* Punto 7 */
+#col-2:target {
+    width: 15%;
+}
+/* Fine - Punto 7 */
+
+
+/* Punto 8 */
+.reset {
+    padding: 4px 16px;
+    margin-left: 10px;
+}
+/* Fine - Punto 8 */

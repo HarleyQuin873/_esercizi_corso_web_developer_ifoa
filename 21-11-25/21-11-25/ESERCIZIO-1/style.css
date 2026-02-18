@@ -1,0 +1,41 @@
+h4{
+    font-size: 42px;
+    color: red;
+}
+
+img{
+    height: 100px;
+    width: 100px;
+}
+
+#p1{
+    border-left: 4px solid red;
+}
+
+#img-4{
+    border-radius: 100%;
+    width: 250px;
+    height: 250px;
+}
+
+#p2{
+    border:6px dashed 
+
+}
+
+.due-colonne .colonna {
+    display: inline-block;
+}
+.due-colonne>.colonna:first-child {
+    width: 50%;
+}
+.due-colonne>.colonna:last-child {
+    width: 40%;
+}
+.tre-colonne .colonna {
+    width: 30%;
+}
+
+ul{
+    color:red
+}

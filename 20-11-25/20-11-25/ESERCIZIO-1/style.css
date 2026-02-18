@@ -1,0 +1,24 @@
+ul{
+    position: static;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 420px;
+}
+div{
+    text-align: center;
+}
+img{
+    width: 320px;
+}
+
+p{
+    margin-left: 400px;
+    margin-right: 400px;
+    background-color: red;
+    color: white;
+}
+
+i{
+    font-size: 20px;
+}

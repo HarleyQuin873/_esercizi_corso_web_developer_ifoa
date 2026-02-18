@@ -1,0 +1,7 @@
+@media screen and (max-width: 768px) {
+    .tre-colonne .colonna{
+        display: block;
+        width: 100%;
+    }
+    
+}

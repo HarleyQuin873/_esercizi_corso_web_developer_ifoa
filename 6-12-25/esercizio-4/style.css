@@ -1,0 +1,27 @@
+h3{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.colonna{
+    width: 49%;
+    display: inline-block;
+}
+
+.due-colonne .colonna:nth-child(1){
+    text-align: right;
+}
+
+/* .due-colonne .colonna:nth-child(2){
+    text-align: left;
+} */
+
+img{
+    width: 300px;
+    height: 300px;
+}
+
+p{
+    margin: 300px;
+}

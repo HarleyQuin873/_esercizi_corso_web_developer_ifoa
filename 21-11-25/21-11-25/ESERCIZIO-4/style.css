@@ -1,0 +1,40 @@
+img{
+    width: 180px;
+    height: 180px;
+}
+
+div h6{
+    text-align: center;
+}
+
+h6{
+    font-size: 40px;
+    color: red;
+}
+
+ul{
+    color: red;
+
+}
+    
+.lista-film li:nth-child(odd){
+    background-color: yellow;
+
+}
+
+p{
+    position: relative;
+    left:40px;
+}
+
+#img-4{
+    border:6px  solid red ;
+}
+
+.galleria-foto .lista-immagini:nth-child(4){
+    margin-left: 40px;
+
+}
+/* #lista-immagini img:nth-child(4){
+    margin-left: 40px;
+} */

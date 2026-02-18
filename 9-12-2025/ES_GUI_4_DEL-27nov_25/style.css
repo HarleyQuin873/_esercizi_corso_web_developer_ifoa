@@ -1,0 +1,42 @@
+.colonna{
+    display: inline-block;
+    width: 15%;
+    height: 100vh;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.colonna:nth-child(1){
+    width: 40%;
+    background-image: url("https://m.media-amazon.com/images/S/pv-target-images/16627900db04b76fae3b64266ca161511422059cd24062fb5d900971003a0b70._SX1080_FMjpg_.jpg");
+}
+.colonna:nth-child(2){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/3/3e/Quo_vado.png");
+}
+.colonna:nth-child(3){
+    background-image: url("https://m.media-amazon.com/images/I/71+k2-r7vQL._AC_UF894,1000_QL80_.jpg");
+}
+.colonna:nth-child(4){
+    background-image: url("https://www.cinematographe.it/wp-content/uploads/2023/05/Fast-and-Furious-1.jpg");
+}
+
+.colonna:nth-child(4) h1{
+    bottom: auto;
+    left: auto;
+    top: 20px;
+    right: 0;
+    /* display: inline-block; */
+     transform: none; 
+}
+
+
+
+h1{
+    position: absolute;
+    background-color: black;
+    color: white;
+    /* padding: 4px 10px; */
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}

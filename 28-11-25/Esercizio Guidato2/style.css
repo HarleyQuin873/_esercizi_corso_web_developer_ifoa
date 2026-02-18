@@ -1,0 +1,39 @@
+.contenitore-menu {
+    background-color: black;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 300px;
+}
+.contenitore-menu li {
+    margin-top: 20px;
+}
+.contenitore-menu a {
+    color: #FFF;
+    font-size: 28px;
+    text-decoration: none;
+}
+.contenitore-menu a:hover {
+    text-decoration: underline;
+}
+.contenitore {
+    margin-left: 300px;
+    text-align: center;
+}
+.contenitore img {
+    width: 300px;
+}
+.contenitore p {
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.pulsante-menu {
+    display: none;
+}
+@media screen and (min-width: 768px) {
+    .pulsante-chiusura {
+        display: none;
+    }
+}
+

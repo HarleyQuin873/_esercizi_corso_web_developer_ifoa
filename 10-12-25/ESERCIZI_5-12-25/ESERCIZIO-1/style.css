@@ -1,0 +1,79 @@
+h1{
+    text-align: center;
+}
+h1, .menu{
+    position: fixed;
+   top: 0;
+   left: 50%;
+   transform: translateX(-50%);
+}
+.menu{ 
+    background-color: white;
+    border: 1px solid black;
+    display: inline-block; 
+    left: 50%;
+    margin-top: 70px;
+}
+.menu ul{
+    padding-left: 0;
+}
+.menu ul li{
+    display: inline;
+    margin: 10px 20px; 
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+.menu a:hover{
+    font-weight: 700;
+}
+.colonna{
+    /* position: relative; */
+    height: 100vh;
+    display: inline-block;
+    width: 49.7%;
+    /* background-repeat: no-repeat;
+    background-size: cover; */
+}
+.colonna img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+body{
+    margin: 0;
+}
+.cinque-colonne .colonna{
+    width: 19.7%;
+}
+
+.polo-nord{
+    text-align: center;
+}
+
+.polo-nord img{
+    width: 300px;
+    height: 300px;
+    margin-top: 200px;
+}
+
+.polo-nord p{
+    margin-left: 500px;
+    margin-right: 500px;
+}
+
+.polo-sud{
+    text-align: center;
+}
+
+.polo-sud img{
+    width: 300px;
+    height: 300px;
+    margin-top: 200px;
+}
+
+.polo-sud p{
+    margin-left: 500px;
+    margin-right: 500px;
+}

@@ -1,0 +1,15 @@
+@media screen and (max-width:1200px){
+    .cinque-colonne .colonna{
+        width: 30%;
+    }
+
+    .menu{
+        display: none;
+    }
+}
+
+@media screen and (max-width:768px){
+    .cinque-colonne .colonna{
+        width: 49%;
+    }
+}

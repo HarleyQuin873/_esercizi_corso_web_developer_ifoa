@@ -1,0 +1,53 @@
+h4{
+    text-align: center;
+    color: red;
+}
+
+.colonna{
+    background-color: yellow;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+.tre-colonne .colonna:nth-child(1){
+    width: 30%;
+}
+
+.tre-colonne .colonna:nth-child(2){
+    width: 20%;
+}
+
+.tre-colonne .colonna:nth-child(3){
+    width: 40%;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}
+
+p{
+    text-align: center;
+    margin-bottom: 120px;
+}
+
+#img-4{
+    border-radius: 100%;
+}
+
+.div-a{
+    text-align: center;
+    
+}
+
+a{
+    background-color: black;
+    color: white;
+}
+
+a:hover{
+    background-color: green;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+

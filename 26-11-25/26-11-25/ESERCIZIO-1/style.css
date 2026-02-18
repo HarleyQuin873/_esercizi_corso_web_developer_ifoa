@@ -1,0 +1,56 @@
+.colonna{
+
+    display: inline-block;
+}
+
+.tre-colonne .colonna:nth-child(1){
+    width: 30%;
+}
+
+.tre-colonne .colonna:nth-child(2){
+    width: 20%;
+}
+
+.tre-colonne .colonna:nth-child(3){
+    width: 45%;
+}
+
+.tre-colonne .colonna img{
+    width: 200px;
+    height: 200px;
+}
+
+.tre-colonne{
+    text-align: center;
+}
+
+#p-1{
+    border-left: 4px solid yellow;
+}
+
+#p-2{
+    transition: margin-left 2s linear,
+                border-left 3s ease;
+}
+
+#p-2:hover{
+   margin-left: 60px;
+   border-left: 2px solid red;
+}
+
+.due-colonne{
+    text-align: center;
+}
+
+.due-colonne .colonna:nth-child(1){
+    width: 45%;
+}
+
+.due-colonne .colonna:nth-child(1){
+    width: 30%;
+}
+
+.due-colonne img {
+   width: 450px;
+   height: 450px;
+}

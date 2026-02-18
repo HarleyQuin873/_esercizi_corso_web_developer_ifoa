@@ -1,0 +1,42 @@
+.colonna{
+    display: inline-block;
+    width: 15%;
+    height: 100vh;
+    top: 0;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.colonna:nth-child(1){
+    width: 40%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHt4BG5bYqPbIRhwK8O-UGLD2nnU5tuN77iQ&s");
+}
+
+.colonna:nth-child(2){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/3/3e/Quo_vado.png");
+}
+.colonna:nth-child(3){
+    background-image: url("https://m.media-amazon.com/images/I/71-B3wMQKxL._AC_UF894,1000_QL80_.jpg");
+}
+.colonna:nth-child(4){
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh4FYCigm4LKSk45zVbx3d_K2DqooRE__TFkVD-oETo6P_DUEADal6pInG1vKmfXENVX_8J7gqIReXDQ_Ffg_hdtfbLekw4FPyCMI9o44GqA&s=10") ;
+}
+
+.colonna:nth-child(4) h1{
+    right: 0;
+    top: 20px;
+    transform: none;
+    /* bottom: 80%; */
+    bottom: auto;
+    left: auto;
+}
+
+h1{
+    position: absolute;
+    left: 50%;
+    bottom: 10%;
+    background-color: black;
+    color: white;
+    /* padding: 10px 10px; */
+    transform: translateX(-50%);
+}

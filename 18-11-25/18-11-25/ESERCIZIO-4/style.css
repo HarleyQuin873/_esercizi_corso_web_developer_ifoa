@@ -1,0 +1,25 @@
+#div-img-1{
+
+    text-align: center;
+}
+
+#div-p{
+    text-align: center;
+    
+}
+#div-p p {    
+    max-width: 300px;
+    display: inline-block;
+}
+
+#div-img-2{
+    text-align: center;
+}
+
+img{
+    width: 800px;
+}
+
+h2:hover+div img{
+   width: 200px;
+}

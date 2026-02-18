@@ -1,0 +1,56 @@
+.colonna{
+    /* width: 49%; */
+    display: inline-block;
+    /* position: relative;
+    top: 0; */
+}
+.due-colonne .colonna{
+    width: 45%;
+}
+/* .tre-colonne{
+    top: 0;
+    height: 100wg;
+    /* width: 200%; 
+} */
+.tre-colonne .colonna{
+    /* width: 16%; */
+    width: 30%;
+    /* display: inline-block; */
+    position: relative;
+    background-color: yellow;
+    min-height: 100vh;
+}
+.tre-colonne .colonna p{
+     position: absolute;
+    background-color: black;
+    color: white;
+    right: 0;
+    top: 0;
+    /* padding: 0px 3px; */
+
+}
+/* h6{
+    top: 0;
+    text-align: left;
+
+} */
+/* h6{
+    position: absolute;
+    background-color: black;
+    color: white;
+    right: 0;
+    top: 0;
+    padding: 10px 20px;
+} */
+/* .colonna p{
+    top: 0;
+    text-align: left;
+} */
+/* body{
+    margin: 0;
+}
+
+.due-colonne .colonna:nth-child(2) p{
+
+    text-align: left;
+} */

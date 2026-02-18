@@ -1,0 +1,48 @@
+.colonna{
+    display: inline-block;
+    position: relative;
+    height: 100vh;
+    /* width: 24.7%; */
+    width: 15%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.quattro-colonne .colonna:nth-child(1){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/thumb/f/f7/Avatar_film_2009.JPG/330px-Avatar_film_2009.JPG");
+    width: 40%;
+}
+.quattro-colonne .colonna:nth-child(2){
+    background-image: url("https://upload.wikimedia.org/wikipedia/it/3/3e/Quo_vado.png");
+}
+
+.quattro-colonne .colonna:nth-child(3){
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh-_7OGazUaS80lQS4wx7n-qCQmDNtiuqrSc5OdfkSCldTZS5En805h1uATbl-VlZZBRlsIuMe2YqunD3M5gE3-awa_XJW8W_cOsFJ2RI&s=10");
+}
+.quattro-colonne .colonna:nth-child(4){
+    background-image: url("https://pad.mymovies.it/filmclub/2003/06/020/locandina.jpg");
+}
+
+body{
+    margin: 0;
+}
+
+h1{
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 3px 10px;
+    text-align: center;
+    /* top: 70%; */
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+}
+
+.colonna:nth-child(4) h1{
+    bottom: auto;
+    top: 20px;
+    right: 0;
+    left: auto;
+    transform: none;
+}
+

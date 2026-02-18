@@ -1,0 +1,7 @@
+@media screen and (max-width: 768px) {
+    .colonna{
+        width: 100%;
+        display: block;
+    }
+    
+}

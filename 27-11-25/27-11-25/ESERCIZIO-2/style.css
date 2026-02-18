@@ -1,0 +1,61 @@
+.colonna{
+    display: inline-block;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+    width: 15%;
+
+}
+
+
+.quattro-colonne .colonna:nth-child(1){
+    width:15%;
+    
+    background-image: url("https://www.aceshowbiz.com/images/still/preview/avatar09.jpg");
+}
+.quattro-colonne .colonna:nth-child(2){
+    /* width: 15%; */
+    
+     background-image: url("https://staticgeopop.akamaized.net/wp-content/uploads/sites/32/2025/11/Quo_vado.jpg?im=Resize,width=570;");
+}
+.quattro-colonne .colonna:nth-child(3){
+    /* width: 15%; */
+    
+     background-image: url("https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2022/11/john-wick-1668095706.jpg");
+}
+
+.quattro-colonne .colonna:nth-child(4){
+    /* width: 15%; */
+    
+     background-image: url("https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2024/02/fast-and-the-furious-9-x-7-game-rant-1.jpg?q=50&fit=crop&w=1296&h=891&dpr=1.5");
+     
+}
+.quattro-colonne .colonna:hover{
+    width: 40%;
+
+}
+
+h1{
+     background-color:black;
+    color: white;
+     position: absolute;
+     bottom: 10px;
+     left: 50%;
+     transform: translateX(-50%);
+
+}
+.quattro-colonne .colonna:nth-child(4) h1 {
+     top:20px;
+     bottom: auto;
+    right: 0;
+    left: auto;
+    transform: none;
+}
+body{
+    background-color: black;
+}
+
+
+
+

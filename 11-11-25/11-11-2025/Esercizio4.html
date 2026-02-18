@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 4</title>
+    <style>
+        .due-colonne .colonna{
+            width: 48%;
+            background-color: pink;
+        }
+
+        .due-colonne.diverse .colonna{
+            width: 70%;
+            background-color: yellow;
+
+        }
+
+        .colonna{
+            display: inline-block;
+        }
+        img{
+            width: 200px;
+            height: 200px;
+        }
+        #colonna-40{
+
+            background-color: orange;
+            width: 40%;
+        }
+
+        #colonna-25{
+
+            background-color: green;
+            width: 25%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Berlusconi
+    1) due colonne 48% | 40%
+       foto da 200px   | foto da200px
+       fondo rosa      | fondo giallo
+    2) due colonne 70% | 25%
+       foto  200px     | foto 200px
+       fondo arancione | fondo verde
+    -->
+
+    <!--1) due colonne 48% | 40%
+       foto da 200px   | foto da200px
+       fondo rosa      | fondo giallo-->
+    <div class="due-colonne">
+        <!--1° colonna-->
+        <div class="colonna">
+            <img src="https://s.yimg.com/zb/imgv1/3d52bbc9-399a-3a05-88c7-637d73c6f962/t_500x300" alt="">
+        </div>
+
+        <!--2° colonna-->
+        <div class="colonna" id="colonna-40">
+            <img  src="https://up.yimg.com/ib/th?id=OVFT.oiJPmifVyVT8Gc3tS4DshC&pid=News&w=512&h=384&c=14&qlt=90&rs=1" alt="">
+        </div>
+    </div>
+
+
+    <!-- 2) due colonne 70% | 25%
+       foto  200px     | foto 200px
+       fondo arancione | fondo verde-->
+    <div class="due-colonne diverse">
+          <!--1° colonna-->
+        <div class="colonna">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.q6J0xaTqMBn4YucURzWOQwHaE8?pid=Api&P=0&h=180" alt="">
+        </div>
+
+        <!--2° colonna-->
+        <div class="colonna" id="colonna-25">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.m_XQPAsyh-fT-q5x0Mxg5AHaEK?pid=Api&P=0&h=180" alt="">
+        </div>
+    </div>
+
+</body>
+</html>

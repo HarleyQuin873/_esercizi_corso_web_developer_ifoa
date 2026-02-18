@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eserciizo 30</title>
+</head>
+<body>
+    <!--
+    1)titolo 2 centrato con grandezza carattere 38px 
+    e fondo colore nero colore carattere bianco        = Puglia
+    2) immagine centrata di 400 px                     = foto
+    3) 3 colonne con paragrafi                         = 33%   |  33%     | 33%
+                                                        andria | barletta | trani
+    4) immagine con larghezza di 420px centrata        =  foto
+                                                          70%    |   28%
+    5) due colonne con liste                           =- bari   | -  lecce
+                                                        - taranto| -  brindisi
+    -->
+
+    <!-- 1)titolo 2 centrato con grandezza carattere 38px 
+    e fondo colore nero colore carattere bianco        = Puglia-->
+    <h2 style="font-size: 38px;text-align: center;background-color: black; color: white;">Puglia</h2>
+
+    <!-- 2) immagine centrata di 400 px                     = foto-->
+    <div style="text-align: center;">
+        <img style="height: 400px; width: 400px;" src="https://www.vieste.it/puglia/cartina-fisica-puglia.jpg" alt="">
+    </div>
+
+    <!--   3) 3 colonne con paragrafi                         = 33%   |  33%     | 33%
+                                                               andria | barletta | trani       -->
+    <div style="text-align: center;">
+        <!--1° colonna-->
+        <div style="display: inline-block; width: 33%;">
+
+            <p>Andria</p>
+        </div>
+
+        <!--2° colonna-->
+        <div style="display: inline-block; width: 33%;">
+            <p>Barletta</p>
+
+        </div>
+
+        <!--3° colonna-->        
+        <div style="display: inline-block; width: 33%;">
+            <p>Trani</p>
+
+        </div>
+    </div>
+
+   <!--  4) immagine con larghezza di 420px centrata        =  foto -->
+     <div style="text-align: center;">
+        <img 
+            width="420px"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Map_of_region_of_Apulia%2C_Italy%2C_with_provinces-it.svg/250px-Map_of_region_of_Apulia%2C_Italy%2C_with_provinces-it.svg.png" alt="">
+     </div>
+
+     <!--5) due colonne con liste                           =- bari   | -  lecce
+                                                             - taranto| -  brindisi  -->
+    <div>
+        <!--1° colonna-->
+        <div style="display: inline-block; width: 70%;">
+
+            <ul >
+                <li>Bari</li>
+                <li>Taranto</li>
+            </ul>
+        </div>
+
+         <!--2° colonna-->
+        <div style="display: inline-block; width: 28%;">
+            <ul >
+                <li>Lecce</li>
+                <li>Brinsisi</li>
+            </ul>
+
+        </div>
+    </div>
+
+
+
+
+</body>
+</html>
